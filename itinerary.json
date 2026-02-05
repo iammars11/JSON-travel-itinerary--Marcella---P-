@@ -37,6 +37,20 @@
           "time": "2:00 PM"
         }
       ]
+    },
+    {
+      "location": "Spain",
+      "arrivalDate": "2026-06-15",
+      "departureDate": "2026-06-20",
+      "modeOfTransport": "Train",
+      "cost": 120.00,
+    
+      "activities": [
+        {
+          "title": "Algar waterfalls Hike",
+          "time": "10:00 AM"
+        }
+      ]
     }
   ]
 }
