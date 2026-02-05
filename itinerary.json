@@ -1,0 +1,42 @@
+{
+  "tripName": "European Summer Adventure",
+  "traveler": {
+    "name": "Mars Johnson",
+    "contact": {
+      "email": "mars.johnson@email.com",
+      "phone": "555-123-4567"
+    }
+  },
+  "destinations": [
+    {
+      "location": "Paris",
+      "arrivalDate": "2026-06-01",
+      "departureDate": "2026-06-05",
+      "activities": [
+        {
+          "title": "Eiffel Tower Visit",
+          "time": "10:00 AM"
+        },
+        {
+          "title": "Seine River Cruise",
+          "time": "6:00 PM"
+        }
+      ]
+    },
+    {
+      "location": "Rome",
+      "arrivalDate": "2026-06-06",
+      "departureDate": "2026-06-10",
+      "activities": [
+        {
+          "title": "Colosseum Tour",
+          "time": "9:00 AM"
+        },
+        {
+          "title": "Vatican Museum Visit",
+          "time": "2:00 PM"
+        }
+      ]
+    }
+  ]
+}
