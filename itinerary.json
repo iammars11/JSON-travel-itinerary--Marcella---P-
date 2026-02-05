@@ -37,6 +37,18 @@
           "time": "2:00 PM"
         }
       ]
-    }
+    },
+    {
+  "location": "Hawaii",
+  "arrivalDate": "2026-06-16",
+  "departureDate": "2026-06-21",
+  "activities": [
+    {"title": "Waikiki Beach Surfing", "time": "9:00 AM"},
+    {"title": "Volcano National Park Tour", "time": "1:00 PM"},
+    {"title": "Luau Dinner Show", "time": "6:30 PM"}
+  ],
+  "transportation": {"mode": "Flight", "cost": 500.00}
+}
+
   ]
 }
